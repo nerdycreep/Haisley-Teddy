@@ -165,7 +165,7 @@ body:has(#kue.on) #lagu{opacity:1;pointer-events:auto;transition-delay:.6s}
 <div id="hbd" aria-live="polite"><small>Thank you for every month with me ♥</small></div>
 <div class="card" id="kartu"><h2>For you</h2><p>These flowers will never wilt, just like my love for you.</p><span>♥</span></div>
 <div class="card" id="isi"><h2>Hi, love</h2><p>Happy new year, dearest. Its a little give ive prepare for you and using my best luck right now.</p><p>I really adore you, haisley. I love your sweet face, lips and your words. Please, live longer for me.</p><p>Will you be my girlfriend? I want to be your boyfriend and i'll treat you well, sayang.</p></div>
-<div class="card" id="foto"><div class="isifoto"><div class="gbr"><span class="rare">★ Rare</span><img id="pc" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc0MDAnIGhlaWdodD0nNTAwJz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzUwMCcgZmlsbD0nI2ZmZDNkZicvPjx0ZXh0IHg9JzIwMCcgeT0nMjY1JyBmb250LXNpemU9JzU2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzdhMTIyOCc+cGhvdG8xPC90ZXh0Pjwvc3ZnPg==" alt="photo1"></div><p class="nama">Lovely</p><small id="urut">1 / 3 · tap buat gacha</small></div></div>
+<div class="card" id="foto"><div class="isifoto"><div class="gbr"><span class="rare">★ Rare</span><img id="pc" src="photo1.jpg" alt="photo1"></div><p class="nama">Lovely</p><small id="urut">1 / 3 · tap buat gacha</small></div></div>
 <div id="lagu"></div>
 <div id="kilat"></div>
 <button id="x" aria-label="Close">×</button>
@@ -212,7 +212,7 @@ $('kue').onclick=()=>{const k=$('kue');
 };
 $('bunga').onclick=()=>{buka($('bunga'));$('kartu').classList.add('on');};
 // Ganti tiga isi di bawah ini dengan fotomu
-const foto=['data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc0MDAnIGhlaWdodD0nNTAwJz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzUwMCcgZmlsbD0nI2ZmZDNkZicvPjx0ZXh0IHg9JzIwMCcgeT0nMjY1JyBmb250LXNpemU9JzU2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzdhMTIyOCc+cGhvdG8xPC90ZXh0Pjwvc3ZnPg==','data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc0MDAnIGhlaWdodD0nNTAwJz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzUwMCcgZmlsbD0nI2ZmZDNkZicvPjx0ZXh0IHg9JzIwMCcgeT0nMjY1JyBmb250LXNpemU9JzU2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzdhMTIyOCc+cGhvdG8yPC90ZXh0Pjwvc3ZnPg==','data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc0MDAnIGhlaWdodD0nNTAwJz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzUwMCcgZmlsbD0nI2ZmZDNkZicvPjx0ZXh0IHg9JzIwMCcgeT0nMjY1JyBmb250LXNpemU9JzU2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzdhMTIyOCc+cGhvdG8zPC90ZXh0Pjwvc3ZnPg=='];
+const foto=['photo1.jpg','photo2.jpg','photo3.jpg'];
 let ke=0;
 function tampil(n){ke=n;$('pc').src=foto[n];$('pc').alt='photo'+(n+1);$('urut').textContent=(n+1)+' / 3 · tap buat gacha';}
 let sibuk=false;
